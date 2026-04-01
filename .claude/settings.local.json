@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node file-organizer.js scan .)",
+      "Bash(node file-organizer.js duplicates .)",
+      "Bash(node file-organizer.js organize . --output /tmp/test-org)",
+      "Bash(node file-organizer.js cleanup /tmp/test-org --older-than 0)",
+      "Bash(node file-organizer.js cleanup /tmp/test-org --older-than 0 --confirm)",
+      "Bash(node file-organizer.js organize . --output /tmp/test-org2)",
+      "Bash(node file-organizer.js cleanup /tmp/test-org2 --older-than 0 --confirm)",
+      "Bash(node file-organizer.js cleanup . --older-than 0)"
+    ]
+  }
+}
