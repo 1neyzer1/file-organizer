@@ -8,7 +8,10 @@
       "Bash(node file-organizer.js cleanup /tmp/test-org --older-than 0 --confirm)",
       "Bash(node file-organizer.js organize . --output /tmp/test-org2)",
       "Bash(node file-organizer.js cleanup /tmp/test-org2 --older-than 0 --confirm)",
-      "Bash(node file-organizer.js cleanup . --older-than 0)"
+      "Bash(node file-organizer.js cleanup . --older-than 0)",
+      "Bash(ls -la ~/pdd-pipeline 2>/dev/null || echo \"does not exist yet\")",
+      "Bash(~/pdd-pipeline/.venv/bin/pip install *)",
+      "Bash(.venv/bin/python -c \"import parse_answers, parse_questions, extract_images, utils, main; print\\('all modules import OK'\\)\")"
     ]
   }
 }
